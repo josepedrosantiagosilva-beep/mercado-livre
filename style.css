@@ -1,0 +1,266 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FDE600;
+}
+.header{
+    background-color: #FDE600;
+    padding: 10px 0;
+  margin-top: -1rem;
+  margin-bottom: 4rem;
+    border-bottom: 1px solid black;
+}
+.container{
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 20px;
+}
+
+.logo{
+    height: 90px;
+    margin-bottom: 10px;
+}
+
+.search-container{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.search-input{
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    height: 34px;
+}
+
+.search-btn{
+    position: relative;
+    background-color: #FDE600;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 10px 20px;
+     height: 34px;
+     right: 6px;
+}
+
+.bars{
+    background-color: #FDE600;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 10px 20px;
+     height: 34px;
+     margin-bottom: 20px;
+}
+
+#menu-lateral {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  width: 250px;
+  height: 100vh;
+  background: white;
+  transition: left 0.3s ease;
+  padding-top: 60px;
+  z-index: 1000;
+}
+
+#menu-lateral img{
+    position: relative;
+  
+   
+}
+#menu-lateral i{
+    position: relative;
+    left: 11.5rem;
+   
+  
+}
+
+#menu-lateral ul li{
+    position: relative;
+    bottom: rem;
+   right: 10px;
+   font-size:17px;
+}
+
+#menu-lateral.ativo {
+  left: 0;
+}
+
+#menu-lateral a {
+  color: rgb(0, 0, 0);
+  display: block;
+  padding: 15px;
+  text-decoration: none;
+}
+
+#fechar {
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+main{
+    padding: 30px  0;
+    background-color: #FDE600;
+}
+
+.section-title{
+    position: relative;
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+    bottom: 6rem;
+}
+
+.products-grid{
+    display: grid;
+}
+
+.hero{
+    max-width: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 50px;
+    
+}
+.hero img{
+    width: 100%;
+    height: auto;
+    z-index: -100;
+}
+
+.hero h1{
+    position: relative;
+    bottom: 8rem;
+}
+
+.hero p{
+    position: relative;
+    bottom: 7rem;
+}
+
+.products-grid{
+    position: relative;
+    right: 5rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.products-card{
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 8px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.products-card img{
+    width: 25rem;
+    padding: 0 10px ;
+    height: 19rem;
+}
+.products-card:hover{
+    transform: translateY(-7px);
+}
+.products-image{
+    object-fit:cover;
+}
+
+.products-title{
+    font-size: 16px;
+    margin-bottom: 10px;
+    height: 40px;
+    overflow: hidden;
+}
+
+.product-price{
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.product-discount{
+    font-size: 14px;
+    color: green;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+footer{
+    background-color: #fff;
+    padding: 15px;
+    text-align: center;
+    margin-top: 50px;
+    border-top: 2px solid #FDE600;
+}
+
+footer p{
+  color: #777;
+  font-size: 14px;
+}
+
+@media(max-width:700px){
+      .header{
+        height: 130px;
+      }
+      .search-btn i{
+        display: none;
+      }
+    .hero h1{
+        font-size: 20px;
+        bottom: 3rem;
+    }
+      .hero p{
+        font-size: 12px;
+        bottom: 3rem;
+    }
+    .products-grid{
+        grid-template-columns: repeat(1, 1fr);
+        position: relative;
+        left: 3rem;
+        padding: 0 40px;
+    }
+    .products-card{
+        padding:10px 5px;
+        width: 21rem;
+    }
+    .products-grid img{
+        width: 20rem;
+        height: 16rem;
+    }
+    .product-price{
+        font-size: 18px;
+    }
+}
+
+@media(min-width:600px){
+      .bars i{
+        display: none;
+    }
+   
+}
